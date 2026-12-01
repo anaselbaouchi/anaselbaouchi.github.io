@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio d’Anas El Baouchi, élève ingénieur en cybersécurité et développement numérique à l’ENSA Fès.">
+  <meta name="theme-color" content="#111217">
+  <title>Anas El Baouchi | Portfolio cybersécurité</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Navigation principale">
+      <a class="brand" href="#accueil"><span class="monogram" aria-hidden="true">AB</span> <span>Anas El Baouchi</span></a>
+      <div class="nav-links">
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+      </div>
+      <a class="button button-outline contact-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="wrap hero" id="accueil" aria-labelledby="titre">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> À la recherche d’un stage PFE</p>
+        <h1 id="titre">Anas<br>El Baouchi<span>.</span></h1>
+        <p class="hero-role">Cybersécurité &amp; développement numérique</p>
+        <p class="hero-intro">Élève ingénieur à l’ENSA Fès, je travaille sur la sécurité des applications et des systèmes. Ici, je présente les outils que j’ai développés, les corrections que j’ai vérifiées et les investigations que j’ai documentées.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projets">Explorer mes études de cas</a>
+          <a class="button button-outline" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <div class="portrait-pattern" aria-hidden="true"></div>
+        <img src="portrait-anas-detoure.png" width="1312" height="1199" alt="Portrait d’Anas El Baouchi" fetchpriority="high">
+        <figcaption>ENSA Fès</figcaption>
+      </figure>
+    </section>
+
+    <section class="section projects" id="projets" aria-labelledby="projets-titre">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="projets-titre">Mes études de cas<span>.</span></h2>
+          <div class="filters" role="group" aria-label="Filtrer les projets" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button type="button" data-filter="stage" aria-pressed="false">Stages</button>
+            <button type="button" data-filter="academic" aria-pressed="false">Académiques</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project featured" id="orange-cyberdefense" data-category="stage">
+            <div class="project-heading"><p class="eyebrow">Stage PFA · Orange Cyberdefense</p><p class="project-date">2026</p></div>
+            <h3>Red Teaming Framework pour systèmes IA/LLM</h3>
+            <p>Un chatbot ou un agent intégré à une plateforme peut être manipulé pour divulguer des données ou déclencher une action non prévue. Chez Orange Cyberdefense, j’ai développé un framework Python pour évaluer ce risque et documenter les résultats.</p>
+            <ul class="tags" aria-label="Technologies et référentiels"><li>Python</li><li>OWASP Top 10 LLM</li><li>MITRE ATLAS</li></ul>
+            <details>
+              <summary>Lire le cas Orange Cyberdefense</summary>
+              <dl class="case-details">
+                <div><dt>Enjeu</dt><dd>Évaluer les conséquences d’un tel détournement pour la plateforme, selon les données et les fonctions auxquelles l’assistant a accès.</dd></div>
+                <div><dt>Ma contribution</dt><dd>J’ai développé un framework en Python pour évaluer la résistance des applications utilisant des LLM à des tentatives de manipulation.</dd></div>
+                <div><dt>Livrable</dt><dd>Des rapports de test qui documentent les comportements observés et les relient à l’OWASP Top 10 LLM et à MITRE ATLAS.</dd></div>
+              </dl>
+            </details>
+          </article>
+          <article class="project" data-category="academic">
+            <div class="project-heading"><p class="eyebrow">Projet académique · Durcissement</p><p class="project-date">6 semaines</p></div>
+            <h3>SharePy - Misconfiguration &amp; Hardening</h3>
+            <p>Des erreurs de configuration peuvent exposer les fichiers d’une application de partage. En équipe, nous avons reproduit 15 erreurs en laboratoire, puis vérifié les corrections à l’aide de contrôles automatisés.</p>
+            <ul class="tags" aria-label="Technologies et référentiels"><li>FastAPI</li><li>Docker</li><li>OWASP</li></ul>
+            <details>
+              <summary>Lire le cas SharePy</summary>
+              <dl class="case-details">
+                <div><dt>Enjeu</dt><dd>Sur une application de partage de fichiers, vérifier que le durcissement corrige les problèmes observés.</dd></div>
+                <div><dt>Ma contribution</dt><dd>J’ai participé à la conception du laboratoire FastAPI, aux exercices en équipe et à la validation des mesures de durcissement.</dd></div>
+                <div><dt>Livrable</dt><dd>Un rapport qui associe les erreurs de configuration aux corrections et à leur validation.</dd></div>
+              </dl>
+            </details>
+          </article>
+          <article class="project" data-category="academic">
+            <div class="project-heading"><p class="eyebrow">Projet académique · Forensique</p><p class="project-date">6 semaines</p></div>
+            <h3>Analyse Forensique Post-Incident</h3>
+            <p>Après un incident, les indices sont dispersés entre la mémoire et le disque. J’ai recoupé ces traces sur une machine Windows 10 en laboratoire pour reconstituer la chronologie et documenter les mécanismes de persistance.</p>
+            <ul class="tags" aria-label="Technologies"><li>Volatility 3</li><li>Autopsy</li><li>FTK Imager</li></ul>
+            <details>
+              <summary>Lire le cas d’investigation</summary>
+              <dl class="case-details">
+                <div><dt>Enjeu</dt><dd>Établir ce qui s’est passé sur la machine à partir des traces disponibles.</dd></div>
+                <div><dt>Ma contribution</dt><dd>J’ai participé à l’acquisition et à l’analyse des traces, puis au rapprochement des observations issues de la mémoire et du disque.</dd></div>
+                <div><dt>Livrable</dt><dd>Un rapport d’investigation avec une chronologie et les éléments qui étayent les conclusions.</dd></div>
+              </dl>
+            </details>
+          </article>
+          <article class="project" data-category="academic">
+            <div class="project-heading"><p class="eyebrow">Projet académique · Détection</p><p class="project-date">5 semaines</p></div>
+            <h3>Honeypot SSH</h3>
+            <p>Pour observer les tentatives d’intrusion sur SSH, il faut isoler le service et pouvoir examiner ses journaux. Avec mon binôme, j’ai déployé un leurre confiné et centralisé ses événements dans ELK pour les suivre en temps réel.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>AppArmor</li><li>Seccomp</li><li>ELK Stack</li></ul>
+            <details>
+              <summary>Lire le cas Honeypot SSH</summary>
+              <p>Nous avons limité les permissions du service avec AppArmor et Seccomp. Voici le trajet d’un événement jusqu’au tableau de bord.</p>
+              <ol class="case-flow" aria-label="Flux des événements du honeypot">
+                <li><strong>Observer</strong>Le leurre SSH journalise les interactions.</li>
+                <li><strong>Centraliser</strong>Les événements remontent dans la pile ELK.</li>
+                <li><strong>Analyser</strong>Le tableau de bord permet d’examiner les événements collectés.</li>
+              </ol>
+            </details>
+          </article>
+          <article class="project" data-category="academic">
+            <div class="project-heading"><p class="eyebrow">Projet académique · Sécurité web</p><p class="project-date">6 semaines</p></div>
+            <h3>Web Vulnerability Scanner</h3>
+            <p>Lors d’un audit web, il faut repérer les pages et formulaires à examiner, puis savoir quels constats traiter en priorité. J’ai développé un outil Python qui cartographie l’application et classe les observations par criticité dans un rapport HTML.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>Docker</li><li>Rapports HTML</li></ul>
+            <details><summary>Lire le cas Web Vulnerability Scanner</summary><p>J’ai validé l’outil sur DVWA et OWASP Juice Shop avant de l’utiliser dans le périmètre d’un audit autorisé du site de l’ADEI ENSAF.</p></details>
+          </article>
+          <article class="project" data-category="stage">
+            <div class="project-heading"><p class="eyebrow">Stage d’initiation · AFD.Tech</p><p class="project-date">2025</p></div>
+            <h3>Analyse des vulnérabilités d’un réseau local</h3>
+            <p>Pour identifier les faiblesses d’un réseau local et décider quoi corriger, j’ai évalué un réseau virtualisé chez AFD.Tech. J’ai croisé les résultats des scans avec les captures de trafic pour formuler des recommandations de sécurité.</p>
+            <ul class="tags" aria-label="Technologies"><li>Nmap</li><li>OpenVAS</li><li>Wireshark</li></ul>
+            <details><summary>Lire le cas AFD.Tech</summary><p>J’ai préparé le laboratoire et rapproché les résultats des scans des observations issues des captures réseau. Le rapport met en relation les constats et les mesures proposées pour réduire les risques.</p></details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section parcours" id="parcours" aria-labelledby="parcours-titre">
+      <h2 id="parcours-titre">Parcours<span>.</span></h2>
+      <ol class="timeline">
+        <li><p class="timeline-date">Juil. – août 2026</p><div><h3>Orange Cyberdefense (Orange Business)</h3><p>Stage PFA · Red Teaming Framework pour systèmes IA/LLM</p></div></li>
+        <li><p class="timeline-date">Juil. 2025</p><div><h3>AFD.Tech, part of Accenture</h3><p>Stage d’initiation · Analyse des vulnérabilités d’un réseau local</p></div></li>
+        <li><p class="timeline-date">2024 – 2027</p><div><h3>ENSA Fès</h3><p>Cycle ingénieur en cybersécurité et développement numérique</p></div></li>
+      </ol>
+      <div class="campus">
+        <h3>Engagement à l’ENSA Fès</h3>
+        <p>J’ai pris des responsabilités au sein de trois équipes étudiantes, comme trésorier de l’ADEI, président du Bureau des sports et chargé des affaires internes du Club de cybersécurité.</p>
+      </div>
+    </section>
+
+    <section class="section skills" id="competences" aria-labelledby="competences-titre">
+      <div class="wrap">
+        <h2 id="competences-titre">Compétences<span>.</span></h2>
+        <div class="skills-grid">
+          <div>
+            <h3>Sécurité offensive &amp; audit</h3>
+            <p>Burp Suite, Gobuster, Nmap, OpenVAS, Metasploit, Nikto et Hydra.</p>
+            <p>Évaluation selon l’OWASP Top 10.</p>
+          </div>
+          <div><h3>Red teaming &amp; IA</h3><p>Sécurité des LLM, OWASP Top 10 LLM, MITRE ATLAS</p></div>
+          <div><h3>Défense &amp; détection</h3><p>Wireshark, tcpdump, ELK Stack, AppArmor, Seccomp</p></div>
+          <div><h3>Investigation numérique</h3><p>Analyse mémoire et disque, Volatility 3, Autopsy, FTK Imager</p></div>
+          <div><h3>Développement</h3><p>Python, FastAPI, C/C++, HTML, CSS, JavaScript, SQL, PL/SQL, Android et SQLite</p></div>
+          <div><h3>Infrastructure &amp; réseaux</h3><p>Docker, Kali Linux, TCP/IP, IPv4/IPv6, architecture Oracle</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section contact" id="contact" aria-labelledby="contact-titre">
+      <p class="eyebrow">Stage PFE</p>
+      <h2 id="contact-titre">Me contacter<span>.</span></h2>
+      <p>Je recherche un stage de fin d’études en cybersécurité.</p>
+      <div class="actions">
+        <a class="button button-primary" href="mailto:anas.elbaouchi@gmail.com">Envoyer un e-mail</a>
+        <a class="button button-outline" href="https://www.linkedin.com/in/anas-el-baouchi">Profil LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap"><span>Anas El Baouchi</span><a href="#accueil">Retour en haut</a></div></footer>
+</body>
+</html>
